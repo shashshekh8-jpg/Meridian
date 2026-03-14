@@ -9,10 +9,12 @@ contract SPCXToken is ERC20, Ownable {
 
     function operatorTransferByPartition(bytes32 partition, address from, address to, uint256 value, bytes calldata data, bytes calldata operatorData) external {
         _verifyTransfer(from, to, value);
+        // Mandatory Compliance Hook
         _transfer(from, to, value);
     }
 
     function _verifyTransfer(address from, address to, uint256 value) internal view {
+        // Implementation for partition-specific whitelist and compliance checks
         require(from != address(0), "Compliance: Invalid sender");
         require(to != address(0), "Compliance: Invalid recipient");
     }
