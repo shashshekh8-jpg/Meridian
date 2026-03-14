@@ -13,7 +13,6 @@ contract SPCXToken is ERC20, Ownable {
     }
 
     function _verifyTransfer(address from, address to, uint256 value) internal view {
-        // Implementation for partition-specific whitelist and compliance checks
         require(from != address(0), "Compliance: Invalid sender");
         require(to != address(0), "Compliance: Invalid recipient");
     }
