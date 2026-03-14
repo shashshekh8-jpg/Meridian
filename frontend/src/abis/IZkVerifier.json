@@ -1,0 +1,12 @@
+[
+  {
+    "name": "verifyProof",
+    "type": "function",
+    "stateMutability": "view",
+    "inputs": [
+      {"name": "proof", "type": "bytes"},
+      {"name": "publicInputs", "type": "uint256[]"}
+    ],
+    "outputs": [{"type": "bool"}]
+  }
+]

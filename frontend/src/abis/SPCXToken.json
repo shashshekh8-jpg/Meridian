@@ -1,0 +1,14 @@
+[
+  {
+    "name": "operatorTransferByPartition",
+    "type": "function",
+    "inputs": [
+      {"name": "partition", "type": "bytes32"},
+      {"name": "from", "type": "address"},
+      {"name": "to", "type": "address"},
+      {"name": "value", "type": "uint256"},
+      {"name": "data", "type": "bytes"},
+      {"name": "operatorData", "type": "bytes"}
+    ]
+  }
+]
